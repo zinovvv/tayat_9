@@ -1,0 +1,22 @@
+int a;
+int f(){
+	return 5/7;
+    int r; {int ddd;}
+}
+
+int ssss() {
+    double d;
+    char c = 5.0/6.0 + 7; 
+    a = d;
+	int k = f; 
+	{
+	    int d = 5/6 + 7;
+	    {
+		    int rrr;
+		    {
+			    int aaa = k();
+		    }
+	    } 
+	}
+    int qqqqqqqqq = 0;
+}
